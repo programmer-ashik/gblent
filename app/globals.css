@@ -2,25 +2,27 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #ffffff;
+  --text: #111113;
+  --text-muted: #555555;
+  --border-color: #e5e5e5;
+  --font-geist-sans: "Geist Sans", sans-serif;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-custom-text: var(--text);
+  --color-custom-muted: var(--text-muted);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  font-family: var(--font-geist-sans);
+  antialiased: true;
+}
+html {
+  overflow-y: scroll; /* Forces the scrollbar track to always stay visible across all pages */
 }
