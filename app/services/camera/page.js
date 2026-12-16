@@ -139,7 +139,7 @@ export default function Camera() {
             </p>
           </div>
           {/* Carousel Container */}
-          <div className='relative w-full h-[420px] md:h-[560px] bg-neutral-950 overflow-hidden shadow-2xl rounded-3xl'>
+          <div className='relative w-full h-[420px] md:min-h-screen bg-neutral-950 overflow-hidden shadow-2xl rounded-3xl'>
             <AnimatePresence mode='wait'>
               <motion.div
                 key={currentSlide}
@@ -147,7 +147,7 @@ export default function Camera() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.7, ease: "easeInOut" }}
-                className='absolute inset-0 w-full h-full'
+                className='absolute inset-0 w-full h-full md:min-h-screen'
               >
                 {/* Camera / Accessory Full Screen Image */}
                 <Image
@@ -156,7 +156,7 @@ export default function Camera() {
                   fill
                   priority
                   sizes='100vw'
-                  className='object-cover w-full h-full z-0'
+                  className=' object-fill w-full h-full z-0'
                 />
 
                 {/* Background Gradient Overlay for Readability */}
@@ -291,13 +291,13 @@ export default function Camera() {
                 </h3>
 
                 {/* Featured Image Banner */}
-                <div className='relative w-full h-[360px] md:h-[500px] bg-neutral-950 rounded-3xl overflow-hidden flex items-center justify-center p-8 shadow-xl'>
+                <div className='relative w-full h-[360px]  md:min-h-screen bg-neutral-950 rounded-3xl overflow-hidden flex items-center justify-center p-8 shadow-xl'>
                   <Image
                     src={post.image}
                     alt={post.title}
                     fill
                     sizes='(max-width: 768px) 100vw, 1200px'
-                    className='object-cover w-full h-full'
+                    className='object-fit w-full h-full'
                   />
                 </div>
 

@@ -1,172 +1,38 @@
 import {
-  ArrowUpRight,
   Cpu,
-  Globe,
+  LifeBuoy,
+  MapPinned,
+  MonitorUp,
   ShieldCheck,
+  Sprout,
   Truck,
-  Layers,
   Terminal,
 } from "lucide-react";
-export const TEAM_MEMBERS = [
-  {
-    id: "ceo-1",
-    name: "A. R. Al-Amin",
-    role: "Chief Executive Officer & Founder",
-    rank: "Executive Commander",
-    experience: "12+ Years",
-    workSince: "2014",
-    department: "Executive Leadership & Global Trade",
-    bio: "Spearheading global strategy, international export partnerships across Spain and Gulf territories, and institutional enterprise expansion.",
-    opinion:
-      "Building GBLent from the ground up has taught me that sovereign technological independence and rigorous international trade standards go hand in hand. Every milestone we achieve reinforces our commitment to excellence.",
-    image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785775645/avatar_mbzdwc.jpg",
-    email: "nahid@gblent.com",
-    isLeader: true,
-    socials: {
-      website: "https://gblent.com",
-      profileUrl: "https://linkedin.com",
-      email: "nahid@gblent.com",
-    },
-  },
-  {
-    id: "member-2",
-    name: "Tanvir Ahmed",
-    role: "Head of Autonomous Systems",
-    rank: "Senior Technical Director",
-    experience: "8+ Years",
-    workSince: "2018",
-    department: "Robotics & Hardware",
-    bio: "Directing engineering pipelines for enterprise drone architecture, aerial survey tech, and institutional robotics programs.",
-    opinion:
-      "Engineering autonomous hardware for state institutions requires unyielding precision. Knowing our systems perform flawlessly under strict security mandates is our greatest reward.",
-    image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785775645/avatar_mbzdwc.jpg",
-    email: "technical@gblent.com",
-    isLeader: false,
-    socials: {
-      website: "https://gblent.com",
-      profileUrl: "https://linkedin.com",
-      email: "technical@gblent.com",
-    },
-  },
-  {
-    id: "member-3",
-    name: "Nusrat Jahan",
-    role: "Director of Digital Architecture",
-    rank: "Principal Architect",
-    experience: "7+ Years",
-    workSince: "2019",
-    department: "Software & UI/UX",
-    bio: "Guiding minimalist European design standards, high-performance web platforms, and scalable system infrastructure.",
-    opinion:
-      "Digital architecture is not just about writing code; it is about creating secure, intuitive gateways that reflect a company's core authority and global prestige.",
-    image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785775645/avatar_mbzdwc.jpg",
-    email: "admin@gblent.com",
-    isLeader: false,
-    socials: {
-      website: "https://gblent.com",
-      profileUrl: "https://linkedin.com",
-      email: "admin@gblent.com",
-    },
-  },
-  {
-    id: "member-4",
-    name: "Farhan Hossain",
-    role: "Global Trade & Logistics Lead",
-    rank: "Operations Director",
-    experience: "9+ Years",
-    workSince: "2017",
-    department: "Jute & Supply Chain",
-    bio: "Managing international sourcing and execution protocols for premium sustainable jute exports to European and Middle Eastern markets.",
-    opinion:
-      "Bridging Bangladeshi agricultural heritage with high-end Spanish and Gulf markets is a profound responsibility. Efficiency and transparency drive every shipment.",
-    image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785775645/avatar_mbzdwc.jpg",
-    email: "accounts@gblent.com",
-    isLeader: false,
-    socials: {
-      website: "https://gbljute.com",
-      profileUrl: "https://linkedin.com",
-      email: "accounts@gblent.com",
-    },
-  },
-];
+
+export { TEAM_MEMBERS } from "@/data/team";
+
 // data/ongoingProjectsData.js
 // Centralized dataset for ongoing projects to support future API integration.
 
 export const ONGOING_PROJECTS = [
-  {
-    id: "proj-01",
-    title: "National Border Thermal Surveillance Expansion",
-    slug: "national-border-thermal-surveillance",
-    category: "Defense Hardware",
-    image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785750714/image-removebg-preview_1_qzwjra.png",
-    startDate: "January 15, 2026",
-    possibleEndDate: "December 30, 2026",
-    responsibleTeam: [
-      {
-        name: "Tanvir Ahmed",
-        role: "Head of Autonomous Systems",
-        email: "technical@gblent.com",
-      },
-      {
-        name: "A. R. Al-Amin",
-        role: "CEO & Executive Commander",
-        email: "nahid@gblent.com",
-      },
-    ],
-    todayProgress:
-      "Successfully calibrated thermal optics nodes and established secure satellite relay link for sector Alpha.",
-    progressPercentage: 68,
-    status: "In Progress",
-  },
-  {
-    id: "proj-02",
-    title: "European Sustainable Jute Supply Digital Hub",
-    slug: "european-jute-supply-digital-hub",
-    category: "Global Trade & Logistics",
-    image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785750939/gbl-removebg-preview_klosg5.png",
-    startDate: "February 01, 2026",
-    possibleEndDate: "October 15, 2026",
-    responsibleTeam: [
-      {
-        name: "Farhan Hossain",
-        role: "Global Trade & Logistics Lead",
-        email: "accounts@gblent.com",
-      },
-      {
-        name: "Nusrat Jahan",
-        role: "Director of Digital Architecture",
-        email: "admin@gblent.com",
-      },
-    ],
-    todayProgress:
-      "Completed container tracking dashboard integration and cleared Spanish customs compliance documentation protocols.",
-    progressPercentage: 45,
-    status: "Active Tracking",
-  },
   {
     id: "proj-03",
     title: "Youth Robotics & Engineering Academy Network",
     slug: "youth-robotics-engineering-academy",
     category: "Education & Robotics",
     image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785750985/gblent-tech-foundation_logo_qjwvqf.png",
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786792539/FIRST-youth-robotics_lquqrp.jpg",
     startDate: "March 10, 2026",
     possibleEndDate: "November 30, 2026",
     responsibleTeam: [
       {
-        name: "Tanvir Ahmed",
-        role: "Head of Autonomous Systems",
+        name: "Mahabub",
+        role: "Senior Technician & Hardware Engineer",
         email: "technical@gblent.com",
       },
       {
-        name: "Nusrat Jahan",
-        role: "Director of Digital Architecture",
+        name: "Mohammad Khalek",
+        role: "Senior Administrator",
         email: "admin@gblent.com",
       },
     ],
@@ -175,46 +41,169 @@ export const ONGOING_PROJECTS = [
     progressPercentage: 82,
     status: "Final Phase",
   },
+  {
+    id: "proj-04",
+    title: "Oil & Gas Refinery Aerial Mapping Support",
+    slug: "oil-gas-refinery-aerial-mapping",
+    category: "Industrial Mapping & Inspection",
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435376/Refinery_Aerial_Mapping_Technology_hmepjm.png",
+    startDate: "Available on request",
+    possibleEndDate: "Set per deployment",
+    description:
+      "GBLENT can support oil and gas refinery teams with aerial site mapping, visual documentation, and infrastructure inspection planning. Each deployment is scoped around site access, client requirements, and applicable aviation approvals.",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
+    ],
+    todayProgress:
+      "Service capability; site assessment, access requirements, and deployment schedule are agreed with each client.",
+    progressPercentage: 0,
+    status: "Service Capability",
+  },
+  {
+    id: "proj-05",
+    title: "Flood & Hill Community Emergency Cargo Support",
+    slug: "flood-hill-community-emergency-cargo",
+    category: "Disaster Response & Logistics",
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435371/Flood_and_Hill_Relief_Operations_kkeckg.png",
+    startDate: "Available on request",
+    possibleEndDate: "Set per deployment",
+    description:
+      "GBLENT can help plan cargo-drone support for flood-affected and hard-to-reach hill communities in Bangladesh, including delivery of essential relief supplies to designated handoff points. Operations depend on weather, payload limits, local coordination, and aviation approvals.",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
+    ],
+    todayProgress:
+      "Service capability; routes, payloads, local coordination, and safety requirements are assessed for each response.",
+    progressPercentage: 0,
+    status: "Service Capability",
+  },
+  {
+    id: "proj-06",
+    title: "Agricultural Heavy-Lift Drone Logistics",
+    slug: "agricultural-heavy-lift-drone-logistics",
+    category: "Agriculture & Rural Logistics",
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435371/lxz2208180358-dji-5331597_1920_cvdil0.jpg",
+    startDate: "Available on request",
+    possibleEndDate: "Set per deployment",
+    description:
+      "GBLENT can support agricultural operations with heavy-lift drone transport of suitable farm supplies and harvested goods between agreed locations, particularly where ground access is difficult. Payloads and routes are assessed against aircraft capacity and applicable operating rules.",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
+    ],
+    todayProgress:
+      "Service capability; payload, route, landing areas, and operating requirements are determined per client.",
+    progressPercentage: 0,
+    status: "Service Capability",
+  },
+  {
+    id: "proj-07",
+    title: "Heavy-Lift Drone Transport for LED Display Projects",
+    slug: "heavy-lift-drone-led-display-transport",
+    category: "Aerial Cargo & Event Infrastructure",
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435368/dji-flycart-100-front-hover-sunset-mountains-800x800-1-e1786532085341_gzgcwn.webp",
+    startDate: "Available on request",
+    possibleEndDate: "Set per deployment",
+    description:
+      "GBLENT can assess heavy-lift drone transport of LED display modules to approved, accessible handoff points at event and installation sites. Final rigging and installation are handled by qualified ground crews, with each operation subject to payload, site-safety, and aviation requirements.",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
+    ],
+    todayProgress:
+      "Service capability; equipment, handoff locations, ground crews, and safety controls are planned per installation.",
+    progressPercentage: 0,
+    status: "Service Capability",
+  },
+  {
+    id: "proj-08",
+    title: "Riverbank, Char-Land & Cyclone Impact Mapping",
+    slug: "riverbank-char-cyclone-impact-mapping",
+    category: "Climate Resilience & Surveying",
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435912/truongdinhanh-boat-9866008_1920_iurstv.jpg",
+    startDate: "Available on request",
+    possibleEndDate: "Set per deployment",
+    description:
+      "GBLENT can provide aerial mapping support for riverbank and char-land changes, as well as post-cyclone infrastructure assessment in Bangladesh. Survey scope, data outputs, and flight plans are agreed with the client and local authorities before deployment.",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
+    ],
+    todayProgress:
+      "Service capability; survey areas, data requirements, and operating approvals are scoped per assignment.",
+    progressPercentage: 0,
+    status: "Service Capability",
+  },
+  {
+    id: "proj-01",
+    title: "European Sustainable Jute Supply Digital Hub",
+    slug: "european-jute-supply-digital-hub",
+    category: "Global Trade & Logistics",
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797071797/gbljute/1797071794961-e1d238e4837c_oqegnx.webp",
+    startDate: "February 01, 2026",
+    possibleEndDate: "October 15, 2026",
+    responsibleTeam: [
+      {
+        name: "Choyon Ahmed",
+        role: "Global Trade & Logistics Lead",
+        email: "accounts@gblent.com",
+      },
+      {
+        name: "Mohammad Khalek",
+        role: "Senior Administrator",
+        email: "admin@gblent.com",
+      },
+    ],
+    todayProgress:
+      "Completed container tracking dashboard integration and cleared Spanish customs compliance documentation protocols.",
+    progressPercentage: 45,
+    status: "Active Tracking",
+  },
 ];
 export const SERVICES_DATA = [
   {
-    id: "serv-01",
-    title: "Defense Hardware & Surveillance Networks",
-    slug: "defense-hardware-surveillance",
-    category: "Institutional Defense",
-    icon: ShieldCheck,
+    id: "serv-04",
+    title: "Digital Architecture & Enterprise Software",
+    slug: "digital-architecture-software",
+    category: "Software & UI/UX",
+    icon: Terminal,
     image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785750714/image-removebg-preview_1_qzwjra.png",
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797436574/Digital_Architecture_Workspace_Banner_zgjfpf.png",
     shortDesc:
-      "Enterprise-grade radar, thermal optics nodes, and secure command hardware deployed for national defense infrastructure.",
+      "Minimalist, high-performance web platforms, secure database infrastructure, and institutional portals built to global standards.",
     fullDesc:
-      "Our defense hardware solutions provide uncompromising reliability in sensitive border and high-security zones. We engineer, source, and integrate state-of-the-art radar tracking, thermal imaging arrays, and encrypted command display consoles designed for zero-downtime operation under extreme environmental conditions.",
+      "Our digital architecture division constructs robust, secure web platforms and enterprise software solutions. Emphasizing clean European minimalist design principles, high-speed execution, and military-grade data security, we build the digital backbone for modern institutions.",
     deliverables: [
-      "Thermal & Infrared Optics Nodes",
-      "Encrypted Command Center Displays",
-      "Perimeter Radar Surveillance Integration",
-      "Rapid Field Maintenance Protocols",
+      "Custom Enterprise Web Platforms",
+      "Secure Database Architecture",
+      "Minimalist UI/UX Design Systems",
+      "API Integration & Cloud Hosting",
     ],
   },
-  {
-    id: "serv-02",
-    title: "Global Trade & Sustainable Jute Export",
-    slug: "global-trade-jute-export",
-    category: "International Trade",
-    icon: Truck,
-    image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785750939/gbl-removebg-preview_klosg5.png",
-    shortDesc:
-      "Streamlined maritime logistics connecting Bangladeshi agricultural jute producers directly with European and Gulf distribution networks.",
-    fullDesc:
-      "Operating via GBL Jute Global (Spain & Gulf), we manage large-scale agricultural commodity exports. We bridge local cultivation excellence with stringent European trade standards, offering fully compliant supply chain logistics, customs brokerage, and container tracking.",
-    deliverables: [
-      "Maritime Export Logistics & Freight",
-      "European & Gulf Compliance Management",
-      "Sustainable Raw Jute Sourcing",
-      "Real-Time Shipment Tracking Dashboard",
-    ],
-  },
+
   {
     id: "serv-03",
     title: "Autonomous Systems & Drone Architecture",
@@ -222,7 +211,7 @@ export const SERVICES_DATA = [
     category: "Robotics & Engineering",
     icon: Cpu,
     image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785750985/gblent-tech-foundation_logo_qjwvqf.png",
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797436444/vectorbirds-networked-mission-architecture-EN-2550x1434_pydija.png",
     shortDesc:
       "High-precision topographical aerial mapping drones and robotic hardware development for municipal and agricultural planning.",
     fullDesc:
@@ -235,22 +224,134 @@ export const SERVICES_DATA = [
     ],
   },
   {
-    id: "serv-04",
-    title: "Digital Architecture & Enterprise Software",
-    slug: "digital-architecture-software",
-    category: "Software & UI/UX",
-    icon: Terminal,
+    id: "serv-02",
+    title: "Global Trade & Sustainable Jute Export",
+    slug: "global-trade-jute-export",
+    category: "International Trade",
+    icon: Truck,
     image:
-      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785750667/image-removebg-preview_f42ly5.png",
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797071797/gbljute/1797071794961-e1d238e4837c_oqegnx.webp",
     shortDesc:
-      "Minimalist, high-performance web platforms, secure database infrastructure, and institutional portals built to global standards.",
+      "Streamlined maritime logistics connecting Bangladeshi agricultural jute producers directly with European and Gulf distribution networks.",
     fullDesc:
-      "Our digital architecture division constructs robust, secure web platforms and enterprise software solutions. Emphasizing clean European minimalist design principles, high-speed execution, and military-grade data security, we build the digital backbone for modern institutions.",
+      "Operating via GBL Jute Global (Spain & Gulf), we manage large-scale agricultural commodity exports. We bridge local cultivation excellence with stringent European trade standards, offering fully compliant supply chain logistics, customs brokerage, and container tracking.",
     deliverables: [
-      "Custom Enterprise Web Platforms",
-      "Secure Database Architecture",
-      "Minimalist UI/UX Design Systems",
-      "API Integration & Cloud Hosting",
+      "Maritime Export Logistics & Freight",
+      "European & Gulf Compliance Management",
+      "Sustainable Raw Jute Sourcing",
+      "Real-Time Shipment Tracking Dashboard",
+    ],
+  },
+  {
+    id: "serv-05",
+    title: "Flood & Hill Community Emergency Cargo Support",
+    slug: "flood-hill-community-emergency-cargo",
+    category: "Disaster Response & Logistics",
+    icon: LifeBuoy,
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435371/Flood_and_Hill_Relief_Operations_kkeckg.png",
+    shortDesc:
+      "On-request cargo-drone planning to help deliver essential relief supplies to flood-affected and hard-to-reach hill communities in Bangladesh.",
+    fullDesc:
+      "GBLENT can help plan cargo-drone support for flood-affected and hard-to-reach hill communities in Bangladesh, including delivery of essential relief supplies to designated handoff points. Routes, payloads, and deployment schedules are assessed for each response. Operations depend on weather, payload limits, local coordination, and applicable aviation approvals.",
+    deliverables: [
+      "Relief-route and payload planning",
+      "Designated handoff-point assessment",
+      "Weather and operational safety review",
+      "Coordination with local responders and relevant authorities",
+    ],
+    availability: "Available on request",
+    deploymentSchedule: "Set per deployment",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
+    ],
+  },
+  {
+    id: "serv-06",
+    title: "Agricultural Heavy-Lift Drone Logistics",
+    slug: "agricultural-heavy-lift-drone-logistics",
+    category: "Agriculture & Rural Logistics",
+    icon: Sprout,
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435371/lxz2208180358-dji-5331597_1920_cvdil0.jpg",
+    shortDesc:
+      "Heavy-lift drone transport for suitable farm supplies and harvested goods, especially where ground access is difficult.",
+    fullDesc:
+      "GBLENT can support agricultural operations with heavy-lift drone transport of suitable farm supplies and harvested goods between agreed locations, particularly where ground access is difficult. Payloads, routes, and landing areas are assessed against aircraft capacity and applicable operating rules. Service is available on request, with each deployment scheduled by agreement.",
+    deliverables: [
+      "Farm-supply and suitable produce transport planning",
+      "Payload and route feasibility assessment",
+      "Rural landing and handoff-point planning",
+      "Operating requirements and aviation approval review",
+    ],
+    availability: "Available on request",
+    deploymentSchedule: "Set per deployment",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
+    ],
+  },
+  {
+    id: "serv-07",
+    title: "Heavy-Lift Drone Transport for LED Display Projects",
+    slug: "heavy-lift-drone-led-display-transport",
+    category: "Aerial Cargo & Event Infrastructure",
+    icon: MonitorUp,
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435368/dji-flycart-100-front-hover-sunset-mountains-800x800-1-e1786532085341_gzgcwn.webp",
+    shortDesc:
+      "Heavy-lift drone transport of LED display modules to approved, accessible handoff points at event and installation sites.",
+    fullDesc:
+      "GBLENT can assess heavy-lift drone transport of LED display modules to approved, accessible handoff points at event and installation sites. Equipment, payload, site access, and handoff locations are planned per installation. Final rigging and installation are handled by qualified ground crews, and each operation is subject to site-safety and aviation requirements.",
+    deliverables: [
+      "LED module and payload feasibility assessment",
+      "Transport planning to approved handoff locations",
+      "Coordination with qualified ground installation crews",
+      "Site-safety and aviation requirements review",
+    ],
+    availability: "Available on request",
+    deploymentSchedule: "Set per deployment",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
+    ],
+  },
+  {
+    id: "serv-08",
+    title: "Riverbank, Char-Land & Cyclone Impact Mapping",
+    slug: "riverbank-char-cyclone-impact-mapping",
+    category: "Climate Resilience & Surveying",
+    icon: MapPinned,
+    image:
+      "https://res.cloudinary.com/dba0ebn3c/image/upload/v1797435912/truongdinhanh-boat-9866008_1920_iurstv.jpg",
+    shortDesc:
+      "Aerial mapping support for riverbank and char-land changes and post-cyclone infrastructure assessment in Bangladesh.",
+    fullDesc:
+      "GBLENT can provide aerial mapping support for riverbank and char-land changes, as well as post-cyclone infrastructure assessment in Bangladesh. Survey areas, data outputs, and flight plans are scoped with the client and local authorities before deployment. Service is available on request, with scheduling agreed for each assignment.",
+    deliverables: [
+      "Riverbank and char-land aerial mapping",
+      "Post-cyclone infrastructure visual assessment",
+      "Survey-area and data-output planning",
+      "Flight-plan coordination with clients and local authorities",
+    ],
+    availability: "Available on request",
+    deploymentSchedule: "Set per deployment",
+    responsibleTeam: [
+      {
+        name: "GBLENT Engineering Team",
+        role: "Drone Systems & Field Support",
+        email: "technical@gblent.com",
+      },
     ],
   },
 ];

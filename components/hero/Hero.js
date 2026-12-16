@@ -7,36 +7,17 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 
-// Standard dynamic slides dataset (Can be easily swapped with backend data later)
+// Default slides fallback (overridden by server-fetched data on homepage)
 const HERO_SLIDES = [
   {
     id: 1,
-    title: "European Minimalist Design & Digital Craft",
-    subtitle: "Precision Engineering",
+    title: "Integrated AV & Technology Solutions",
+    subtitle: "Global Enterprise",
     description:
-      "Crafting exceptional digital experiences and enterprise-grade hardware frameworks with timeless principles.",
-    image: "/slide1.jpg", // Replace with your local folder path or backend image URL
-    primaryCta: { text: "Explore Products", path: "/products" },
-    secondaryCta: { text: "Discover More", path: "/about" },
-  },
-  {
-    id: 2,
-    title: "Advanced Robotic & Drone Ecosystems",
-    subtitle: "Next-Gen Hardware",
-    description:
-      "Integrated autonomous systems engineered for high-performance enterprise and professional deployments.",
-    image: "/slide2.jpg",
-    primaryCta: { text: "View Systems", path: "/products/drones" },
-    secondaryCta: { text: "Learn More", path: "/services" },
-  },
-  {
-    id: 3,
-    title: "Immersive Optical Scanning & Imagery",
-    subtitle: "Enterprise Scanners",
-    description:
-      "Capture reality with ultra-high precision optics tailored for professional mapping and industrial analysis.",
-    image: "/slide3.jpg",
-    primaryCta: { text: "Discover Scanners", path: "/products/scanners" },
+      "Turnkey audio-visual, communication, surveillance, and automation solutions for government, defense, and commercial sectors.",
+    image:
+      "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=80",
+    primaryCta: { text: "Our Services", path: "/services" },
     secondaryCta: { text: "Contact Us", path: "/contact" },
   },
 ];

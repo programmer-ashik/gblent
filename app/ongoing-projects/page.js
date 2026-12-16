@@ -36,10 +36,10 @@ export default function OngoingProjectsPage({
   }, [initialProjects]);
 
   return (
-    <div className='w-full bg-white text-neutral-900 pt-32 pb-28 overflow-hidden'>
-      <div className='max-w-5xl mx-auto px-6 md:px-8 flex flex-col gap-24'>
+    <div className='w-full text-neutral-900 pt-32 pb-28 overflow-hidden'>
+      <div className='w-full mx-auto px-6 md:px-8 gap-24'>
         {/* Page Header */}
-        <div className='flex flex-col items-center text-center max-w-3xl mx-auto gap-6'>
+        <div className='flex flex-col items-center text-center w-full md:min-w-7xl mx-auto gap-6 py-8'>
           <span className='text-xs uppercase tracking-widest text-neutral-400 font-semibold bg-neutral-100 px-3.5 py-1.5 rounded-full border border-neutral-200'>
             Field Reports & Deployments
           </span>
@@ -60,7 +60,7 @@ export default function OngoingProjectsPage({
           </div>
         ) : (
           /* Blog Feed Layout */
-          <div className='flex flex-col gap-24'>
+          <div className='flex flex-col items-center gap-24 bg-white w-full'>
             {projects.map((project, index) => (
               <motion.article
                 key={project.id}
@@ -98,12 +98,12 @@ export default function OngoingProjectsPage({
                 </h2>
 
                 {/* Large Featured Image Banner */}
-                <div className='relative w-full h-[380px] md:h-[480px] bg-neutral-950 rounded-3xl overflow-hidden flex items-center justify-center p-8 shadow-xl'>
+                <div className='relative w-full h-[380px] md:min-h-screen bg-neutral-950 rounded-3xl overflow-hidden flex items-center justify-center p-8 shadow-xl'>
                   <Image
                     src={project.image}
                     alt={project.title}
                     fill
-                    className='object-contain p-12'
+                    className='object-fit rounded-3xl'
                   />
                 </div>
 

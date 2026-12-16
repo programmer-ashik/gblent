@@ -141,7 +141,7 @@ export default function ConferenceSystem() {
             </p>
           </div>
           {/* Carousel Container */}
-          <div className='relative w-full h-[420px] md:h-[560px] bg-neutral-950 overflow-hidden shadow-2xl rounded-3xl'>
+          <div className='relative w-full h-[420px] md:min-h-screen bg-neutral-950 overflow-hidden shadow-2xl rounded-3xl'>
             <AnimatePresence mode='wait'>
               <motion.div
                 key={currentSlide}
@@ -292,12 +292,12 @@ export default function ConferenceSystem() {
                 </h3>
 
                 {/* Featured Image Banner */}
-                <div className='relative w-full h-[360px] md:h-[600px] bg-neutral-950 rounded-3xl overflow-hidden flex items-center justify-center p-8 shadow-xl'>
+                <div className='relative w-full h-[420px]  md:min-h-screen bg-neutral-950 rounded-3xl overflow-hidden flex items-center justify-center p-8 shadow-xl'>
                   <Image
                     src={post.image}
                     alt={post.title}
                     fill
-                    className='object-fite w-full h-full'
+                    className='object-fill w-full h-full'
                   />
                 </div>
 

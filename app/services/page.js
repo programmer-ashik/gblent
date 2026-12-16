@@ -92,7 +92,7 @@ export default function ServicesPage({ initialServices = SERVICES_DATA }) {
                       src={service.image}
                       alt={service.title}
                       fill
-                      className='object-contain p-12'
+                      className='object-fit'
                     />
                   </div>
 

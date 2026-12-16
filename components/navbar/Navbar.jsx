@@ -89,21 +89,43 @@ export default function Navbar() {
         }`}
       >
         {/* Left Side: Logo & Desktop Links */}
-        <div className='flex items-center gap-12'>
+        <div className='flex items-center gap-8'>
           {/* Brand Logo / Icon */}
           <Link
             href='/'
             onClick={handleNavigationClick}
-            className='flex items-center gap-2'
+            className='flex items-center'
           >
-            <div className='relative bg-white w-12 h-12 rounded-full overflow-hidden'>
+            <div
+              className={`relative w-16 h-16 rounded-full overflow-hidden shrink-0 flex items-center justify-center ${
+                useDarkText
+                  ? "bg-transparent text-white"
+                  : "bg-transparent text-orange-500"
+              }`}
+            >
               <Image
-                src='/logo.png'
-                alt='Gblent Logo'
-                fill
-                className='object-contain object-left rounded-full p-1'
-                priority
+                src='https://res.cloudinary.com/dba0ebn3c/image/upload/v1787504709/logo_qxaztf.png'
+                alt='Brand Logo'
+                width={60}
+                height={60}
+                className='object-cover w-full h-full'
               />
+            </div>
+            <div className='hidden sm:flex flex-col'>
+              <span
+                className={`text-sm font-bold tracking-tight leading-tight ${
+                  useDarkText ? "text-neutral-900" : "text-white"
+                }`}
+              >
+                Global Enterprise
+              </span>
+              <span
+                className={`text-[10px] uppercase tracking-widest font-semibold ${
+                  useDarkText ? "text-neutral-500" : "text-neutral-300"
+                }`}
+              >
+                AV & Technology Solutions
+              </span>
             </div>
           </Link>
 
@@ -123,9 +145,9 @@ export default function Navbar() {
                       onClick={() => toggleDropdown(item.label)}
                       className={`flex items-center gap-1 text-md transition-colors py-2 font-semibold ${
                         isOpen || isPathActive
-                          ? "text-black"
+                          ? "text-orange-500"
                           : useDarkText
-                            ? "text-neutral-600 hover:text-black"
+                            ? "text-neutral-600 hover:text-orange-500"
                             : "text-neutral-200 hover:text-white"
                       }`}
                     >
@@ -142,9 +164,9 @@ export default function Navbar() {
                       onClick={handleNavigationClick}
                       className={`flex items-center gap-1 text-md transition-colors py-2 font-semibold ${
                         isPathActive
-                          ? "text-black"
+                          ? "text-orange-500"
                           : useDarkText
-                            ? "text-neutral-600 hover:text-black"
+                            ? "text-neutral-600 hover:text-orange-500"
                             : "text-neutral-200 hover:text-white"
                       }`}
                     >
@@ -159,25 +181,49 @@ export default function Navbar() {
 
         {/* Right Side: Action Icons & Mobile Toggle */}
         <div className='flex items-center gap-2 md:gap-4'>
-          {ACTION_ICONS.map((action) => (
-            <Link
-              key={action.label}
-              href={action.path}
-              onClick={handleNavigationClick}
-              title={action.label}
-              className={`group relative flex items-center justify-center w-10 h-10 rounded-full border border-transparent transition-all duration-300 ease-out hover:scale-105 active:scale-95 ${
-                useDarkText
-                  ? "text-neutral-600 hover:bg-neutral-100 hover:border-neutral-200 hover:text-black"
-                  : "text-white hover:bg-white/10 hover:border-white/20"
-              }`}
-            >
-              <DynamicIcon
-                name={action.icon}
-                className='w-5 h-5 transition-transform duration-300 group-hover:rotate-6'
-                strokeWidth={1.5}
-              />
-            </Link>
-          ))}
+          {ACTION_ICONS.map((action) => {
+            const isExternal =
+              action.path.startsWith("tel:") ||
+              action.path.startsWith("mailto:");
+            const linkClass = `group relative flex items-center justify-center w-10 h-10 rounded-full border border-transparent transition-all duration-300 ease-out hover:scale-105 active:scale-95 ${
+              useDarkText
+                ? "text-neutral-600 hover:bg-neutral-100 hover:border-neutral-200 hover:text-orange-500"
+                : "text-white hover:bg-white/10 hover:border-white/20"
+            }`;
+
+            if (isExternal) {
+              return (
+                <a
+                  key={action.label}
+                  href={action.path}
+                  title={action.label}
+                  className={linkClass}
+                >
+                  <DynamicIcon
+                    name={action.icon}
+                    className='w-5 h-5 transition-transform duration-300 group-hover:rotate-6'
+                    strokeWidth={1.5}
+                  />
+                </a>
+              );
+            }
+
+            return (
+              <Link
+                key={action.label}
+                href={action.path}
+                onClick={handleNavigationClick}
+                title={action.label}
+                className={linkClass}
+              >
+                <DynamicIcon
+                  name={action.icon}
+                  className='w-5 h-5 transition-transform duration-300 group-hover:rotate-6'
+                  strokeWidth={1.5}
+                />
+              </Link>
+            );
+          })}
 
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -221,7 +267,7 @@ export default function Navbar() {
                           <Link
                             href={subItem.path}
                             onClick={handleNavigationClick}
-                            className='text-sm text-neutral-500 hover:text-black transition-colors'
+                            className='text-sm text-neutral-500 hover:text-orange-500 transition-colors'
                           >
                             {subItem.label}
                           </Link>
@@ -249,7 +295,7 @@ export default function Navbar() {
                   <Link
                     href={activeMenu.featured.linkPath}
                     onClick={handleNavigationClick}
-                    className='inline-flex items-center gap-2 text-xs font-semibold text-black hover:underline uppercase tracking-wider'
+                    className='inline-flex items-center gap-2 text-xs font-semibold text-orange-500 hover:underline uppercase tracking-wider'
                   >
                     {activeMenu.featured.linkText}
                     <ArrowRight className='w-3.5 h-3.5' />
@@ -290,7 +336,7 @@ export default function Navbar() {
                           onClick={() => toggleMobileSubmenu(item.label)}
                           className={`flex items-center justify-between text-lg font-medium transition-colors py-1 ${
                             isSubOpen || isPathActive
-                              ? "text-black font-semibold"
+                              ? "text-orange-500 font-semibold"
                               : "text-neutral-700"
                           }`}
                         >
@@ -307,7 +353,7 @@ export default function Navbar() {
                           onClick={handleNavigationClick}
                           className={`text-lg font-medium py-1 ${
                             isPathActive
-                              ? "text-black font-semibold"
+                              ? "text-orange-500 font-semibold"
                               : "text-neutral-700"
                           }`}
                         >
@@ -328,7 +374,7 @@ export default function Navbar() {
                                   key={subItem.label}
                                   href={subItem.path}
                                   onClick={handleNavigationClick}
-                                  className='text-sm text-neutral-600 hover:text-black py-1 transition-colors'
+                                  className='text-sm text-neutral-600 hover:text-orange-500 py-1 transition-colors'
                                 >
                                   {subItem.label}
                                 </Link>
@@ -353,7 +399,7 @@ export default function Navbar() {
                               <Link
                                 href={item.featured.linkPath}
                                 onClick={handleNavigationClick}
-                                className='inline-flex items-center gap-2 text-xs font-semibold text-black uppercase tracking-wider'
+                                className='inline-flex items-center gap-2 text-xs font-semibold text-orange-500 uppercase tracking-wider'
                               >
                                 {item.featured.linkText}
                                 <ArrowRight className='w-3.5 h-3.5' />
@@ -370,7 +416,8 @@ export default function Navbar() {
 
             {/* Mobile Footer Meta */}
             <div className='pt-8 mt-8 border-t border-neutral-100 text-center text-xs text-neutral-400'>
-              © {new Date().getFullYear()} Gblent.com. All rights reserved.
+              © {new Date().getFullYear()} Global Enterprise. All rights
+              reserved.
             </div>
           </motion.div>
         )}

@@ -1,79 +1,89 @@
 // constants/navigation.js
 
-// constants/navigation.js
-
 export const NAV_LINKS = [
   {
-    label: "Our Service",
+    label: "Home",
+    path: "/",
+    type: "simple",
+  },
+  {
+    label: "About",
+    path: "/about",
+    type: "simple",
+  },
+  {
+    label: "Services",
     path: "/services",
     type: "dropdown",
     columns: [
       {
-        title: "Services & Maintenance",
+        title: "Audio-Visual Solutions",
         items: [
-          { label: "Drone & Robotic", path: "/services/drone-robotic" },
-          { label: "Camera Systems", path: "/services/camera" },
-          { label: "Precision Scanner", path: "/services/scanner" },
+          { label: "Conference Room AV", path: "/services/conference-system" },
+          { label: "Video Conferencing", path: "/services/conference-system" },
+          { label: "LED Video Walls", path: "/services/camera" },
         ],
       },
       {
-        title: "Enterprise Solutions",
+        title: "Security & Communication",
         items: [
-          { label: "Conference System", path: "/services/conference-system" },
-          { label: "Network Equipment", path: "/services/network-equipment" },
+          { label: "CCTV & Surveillance", path: "/services/camera" },
+          {
+            label: "Network Infrastructure",
+            path: "/services/network-equipment",
+          },
           { label: "Custom Software", path: "/services/software" },
         ],
       },
     ],
     featured: {
-      title: "Discover elite engineering support and custom installations.",
-      linkText: "Explore services",
+      title:
+        "Turnkey AV, communication, and surveillance solutions for government and defense organizations.",
+      linkText: "Explore all services",
       linkPath: "/services",
       image:
-        "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=600&q=80",
+        "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80",
     },
   },
   {
-    label: "Our Products",
-    path: "/products",
-    type: "simple", // or simple link if no dropdown needed
-  },
-  {
     label: "Buy Online",
-    path: "/buy-online",
+    path: "https://rcdrone.gblent.com",
     type: "dropdown",
     columns: [
       {
         title: "Buy online",
         items: [
-          { label: "RC Drone", path: "/buy-online/rc-drone" },
-          { label: "GBLmeet Camera", path: "/buy-online/gblmeet-camera" },
-          {
-            label: "Network Accessories",
-            path: "/buy-online/network-accessories",
-          },
-          { label: "Digital Display", path: "/buy-online/digital-display" },
+          { label: "GBL RC Drone", path: "https://rcdrone.gblent.com" },
+          { label: "GBLmeet Camera", path: "https://www.gblmeet.com" },
         ],
       },
       {
         title: "Gblent Trade-in",
-        items: [{ label: "Start rating", path: "/buy-online/trade-in" }],
+        items: [{ label: "GBLJUTE", path: "https://www.gbltrade.es" }],
       },
     ],
     featured: {
       title:
         "Discover genuine Gblent accessories now. For the right equipment and even more storage space.",
       linkText: "Buy online",
-      linkPath: "/buy-online",
+      linkPath: "https://rcdrone.gblent.com",
       image:
         "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80",
     },
   },
+  {
+    label: "Projects",
+    path: "/ongoing-projects",
+    type: "simple",
+  },
+  {
+    label: "Clients",
+    path: "/#clients",
+    type: "simple",
+  },
 ];
 
 export const ACTION_ICONS = [
-  { label: "Profile", path: "/profile", icon: "User" },
-  { label: "Cart", path: "/cart", icon: "ShoppingCart" },
-  { label: "Wishlist", path: "/wishlist", icon: "Heart" },
   { label: "Contact", path: "/contact", icon: "MapPin" },
+  { label: "Call Us", path: "tel:+8801932220222", icon: "Phone" },
 ];

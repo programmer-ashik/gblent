@@ -79,18 +79,13 @@ export default function ContactPage() {
               <MapPin className='w-5 h-5' />
             </div>
             <h3 className='text-lg font-medium tracking-tight text-neutral-900 pt-2'>
-              Office Headquarters
+              Office Location
             </h3>
-            <p className='text-neutral-600 text-sm leading-relaxed'>
-              GBLent Enterprise & GBL Jute Trade
-              <br />
-              Gulshan / Motijheel Commercial Area
-              <br />
-              Dhaka, Bangladesh
-            </p>
-            <span className='text-xs font-semibold text-neutral-400 uppercase tracking-wider pt-2'>
-              Global Operations: Spain & Gulf Region
-            </span>
+
+            <li className='text-neutral-400 text-xs leading-relaxed'>
+              Plot No# B/49, Block No# E, Zakir Hossain Road, Mohammadpur,
+              Dhaka-1207
+            </li>
           </motion.div>
 
           {/* Direct Phone Card */}

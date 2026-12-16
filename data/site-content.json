@@ -1,0 +1,332 @@
+{
+  "company": {
+    "name": "Global Enterprise",
+    "tagline": "Bangladesh's Trusted AV, Communication & Integrated Technology Partner",
+    "website": "www.gblent.com",
+    "email": "globalenterprise.source@gmail.com",
+    "phone": "+88 01932-220222",
+    "registeredAddress": "Plot # 564, Road # 3/A, Nobody Housing Society, Adabor, Dhaka-1207, Bangladesh",
+    "corporateOffice": "Plot No# B/49, Block No# E. Zakir Hossain Road. Mohammadpur, Dhaka-1207, Bangladesh",
+    "tradeLicense": "TRAD/DNCC/078433/2022",
+    "established": "2015",
+    "tin": "482714891031",
+    "bin": "002310978-0402",
+    "turnover": "BDT 15 Crore",
+    "employees": 15,
+    "overview": "Global Enterprise is a leading Bangladeshi specialist in high-performance Audio-Visual (AV), Communication, Surveillance, and Integrated Technology Solutions. The company combines cutting-edge technology, innovative design, and professional engineering expertise to deliver reliable and future-ready solutions for government organizations, defense establishments, educational institutions, commercial facilities, auditoriums, command centers, and critical infrastructure projects.",
+    "mission": "To deliver innovative, reliable, and sustainable technology solutions that empower organizations through advanced audio-visual, communication, surveillance, and automation systems while maintaining the highest standards of quality, professionalism, and customer satisfaction.",
+    "vision": "To become Bangladesh's most trusted and preferred technology integration partner for Audio-Visual, Communication, Security, and Smart Infrastructure Solutions across government, defense, and commercial sectors."
+  },
+  "heroSlides": [
+    {
+      "id": 1,
+      "title": "Advanced FPV Drones & Robotic Systems",
+      "subtitle": "Autonomous Air & Ground Vehicles",
+      "description": "High-performance quadcopters, autonomous navigation kits, and precision robotic platforms designed for industrial inspection and aerial racing.",
+      "image": "/slide1.jpg",
+      "primaryCta": { "text": "Shop Components", "path": "/products" },
+      "secondaryCta": { "text": "Learn More", "path": "/about" }
+    },
+    {
+      "id": 2,
+      "title": "Integrated AV & Technology Solutions",
+      "subtitle": "Global Enterprise",
+      "description": "Turnkey audio-visual, communication, surveillance, and automation solutions for government, defense, and commercial sectors across Bangladesh.",
+      "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=80",
+      "primaryCta": { "text": "Our Services", "path": "/services" },
+      "secondaryCta": { "text": "Contact Us", "path": "/contact" }
+    },
+    {
+      "id": 3,
+      "title": "LED Video Walls & Command Centers",
+      "subtitle": "Flagship Solutions",
+      "description": "Large-format LED displays, video walls, and command & control room solutions for mission-critical national organizations.",
+      "image": "/slide5.jpg",
+      "primaryCta": { "text": "View Projects", "path": "/ongoing-projects" },
+      "secondaryCta": { "text": "About Us", "path": "/about" }
+    },
+    {
+      "id": 4,
+      "title": "Security & Surveillance Systems",
+      "subtitle": "Defense & Government",
+      "description": "CCTV surveillance, access control, and integrated security management for defense establishments and strategic institutions.",
+      "image": "/slide4.png",
+      "primaryCta": { "text": "Our Clients", "path": "/#clients" },
+      "secondaryCta": { "text": "Learn More", "path": "/about" }
+    }
+  ],
+  "services": [
+    {
+      "id": "av-solutions",
+      "title": "Audio-Visual Solutions",
+      "category": "AV Systems",
+      "description": "Conference room AV, video conferencing, interactive displays, LED video walls, projection systems, and auditorium solutions.",
+      "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
+      "path": "/services/conference-system",
+      "items": [
+        "Conference Room AV Systems",
+        "Video Conferencing Systems",
+        "Interactive Display Solutions",
+        "Large Format LED Display Systems",
+        "Video Walls & Projection Systems",
+        "Auditorium & Multipurpose Hall Solutions"
+      ]
+    },
+    {
+      "id": "sound-engineering",
+      "title": "Sound Engineering Solutions",
+      "category": "Professional Audio",
+      "description": "Public address systems, professional sound reinforcement, conference systems, digital audio processing, and broadcast audio solutions.",
+      "image": "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786778575/AUDIO_ENGINEERING_mnhgaz.jpg",
+      "path": "/services/conference-system",
+      "items": [
+        "Public Address (PA) Systems",
+        "Professional Sound Reinforcement",
+        "Conference & Discussion Systems",
+        "Digital Audio Processing Systems",
+        "Broadcast Audio Solutions"
+      ]
+    },
+    {
+      "id": "security-surveillance",
+      "title": "Security & Surveillance",
+      "category": "Integrated Security",
+      "description": "CCTV surveillance, access control, command & control room solutions, and integrated security management systems.",
+      "image": "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786778627/tungart7-woman-8656655_1920_o54mcj.jpg",
+      "path": "/services/camera",
+      "items": [
+        "CCTV Surveillance Systems",
+        "Access Control Systems",
+        "Command & Control Room Solutions",
+        "Integrated Security Management Systems"
+      ]
+    },
+    {
+      "id": "lighting-solutions",
+      "title": "Lighting Solutions",
+      "category": "Intelligent Lighting",
+      "description": "Intelligent lighting, theatrical & stage lighting, architectural lighting, ambient solutions, and auditorium lighting control.",
+      "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+      "path": "/services",
+      "items": [
+        "Intelligent Lighting Systems",
+        "Theatrical & Stage Lighting",
+        "Architectural Lighting",
+        "Ambient Lighting Solutions",
+        "Auditorium Lighting Control Systems"
+      ]
+    },
+    {
+      "id": "communication-systems",
+      "title": "Communication Systems",
+      "category": "Secure Communication",
+      "description": "Secure communication systems, radio communication links, network infrastructure, and command communication systems.",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80",
+      "path": "/services/network-equipment",
+      "items": [
+        "Secure Communication Systems",
+        "Radio Communication Links",
+        "Network Infrastructure Solutions",
+        "Command Communication Systems"
+      ]
+    },
+    {
+      "id": "industrial-automation",
+      "title": "Industrial & Automation",
+      "category": "Smart Infrastructure",
+      "description": "Industrial automation systems, SCADA solutions, and monitoring & control systems for critical infrastructure.",
+      "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80",
+      "path": "/services/software",
+      "items": [
+        "Industrial Automation Systems",
+        "SCADA Solutions",
+        "Monitoring & Control Systems"
+      ]
+    }
+  ],
+  "flagshipSolutions": [
+    "Live Performance Sound Systems & PA Installations",
+    "Conference Room & Boardroom AV Solutions",
+    "Video Conferencing & Collaboration Systems",
+    "LED Video Walls & Large Format Displays",
+    "Projection Mapping Solutions",
+    "Immersive Audio Systems",
+    "Broadcast Studio Installations",
+    "Intelligent Lighting Integration",
+    "Multi-Purpose Auditorium Solutions",
+    "Command & Control Room Solutions",
+    "Security Monitoring Centers",
+    "Digital Signage & Information Display Systems"
+  ],
+  "visionSections": [
+    {
+      "id": "mission",
+      "title": "Delivering Innovation with Integrity",
+      "subtitle": "Our Mission",
+      "description": "To deliver innovative, reliable, and sustainable technology solutions that empower organizations through advanced audio-visual, communication, surveillance, and automation systems while maintaining the highest standards of quality, professionalism, and customer satisfaction.",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80",
+      "primaryCta": { "text": "Our Services", "path": "/services" },
+      "secondaryCta": { "text": "Contact Us", "path": "/contact" },
+      "reverse": false
+    },
+    {
+      "id": "vision",
+      "title": "Bangladesh's Most Trusted Technology Partner",
+      "subtitle": "Our Vision",
+      "description": "To become Bangladesh's most trusted and preferred technology integration partner for Audio-Visual, Communication, Security, and Smart Infrastructure Solutions across government, defense, and commercial sectors.",
+      "image": "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786779721/__2_k4lack.jpg",
+      "primaryCta": { "text": "About Us", "path": "/about" },
+      "secondaryCta": { "text": "Our Projects", "path": "/ongoing-projects" },
+      "reverse": true
+    }
+  ],
+  "ongoingProjects": [
+    {
+      "id": "dgfi-led-display",
+      "projectName": "247 Inch Samsung COB LED Display Project",
+      "organization": "Director General of Forces Intelligence (DGFI)",
+      "status": "Ongoing",
+      "description": "Global Enterprise is currently executing a high-profile project for DGFI, involving supply, installation, testing & commissioning of a 247-inch Samsung COB LED Display, advanced audio-visual system integration, control & monitoring infrastructure, display management solutions, and complete system commissioning with user training.",
+      "gallery": [
+        "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786779915/ULTRA_THIN_COB_LED_DISPLAY_wcsgo7.jpg",
+        "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786779914/LED_Screen_in_Dubai_vgrjne.jpg"
+      ],
+      "reverse": false
+    },
+    {
+      "id": "coast-guard-led",
+      "projectName": "Outdoor LED Display Systems",
+      "organization": "Bangladesh Coast Guard",
+      "status": "Completed",
+      "description": "Successfully delivered and commissioned 08 outdoor LED display systems for Bangladesh Coast Guard, enhancing operational communication and public information display capabilities.",
+      "gallery": [
+        "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786779914/LED_Screen_in_Dubai_vgrjne.jpg",
+        "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786779915/ULTRA_THIN_COB_LED_DISPLAY_wcsgo7.jpg"
+      ],
+      "reverse": true
+    },
+    {
+      "id": "lged-led-network",
+      "projectName": "Indoor LED Display Network — 19 Districts",
+      "organization": "Local Government Engineering Department (LGED)",
+      "status": "Completed",
+      "description": "Deployed indoor LED display systems across 19 districts including Dhaka, Patuakhali, Noakhali, Mymensingh, Rangpur, Narayanganj, Barishal, Kushtia, Bogura, Madaripur, Dinajpur, Sylhet, Faridpur, Rajshahi, Pabna, Khulna, Chattogram, Cumilla & Jashore.",
+      "gallery": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "reverse": false
+    }
+  ],
+  "ledProjects": [
+    {
+      "authority": "Pubali Bank PLC, SOC Room (Lead by Samsung)",
+      "type": "Indoor LED Display",
+      "quantity": 1
+    },
+    {
+      "authority": "Police Control Room (Lead by Samsung)",
+      "type": "Indoor LED Display",
+      "quantity": 1
+    },
+    {
+      "authority": "Lead by Samsung",
+      "type": "Indoor LED Display",
+      "quantity": 1
+    },
+    {
+      "authority": "NDC (Lead by Samsung)",
+      "type": "Indoor LED Display",
+      "quantity": 1
+    },
+    {
+      "authority": "Military Museum (Lead by Samsung)",
+      "type": "Indoor LED Display",
+      "quantity": 1
+    },
+    { "authority": "BIMRAD", "type": "Indoor LED Display", "quantity": 1 },
+    { "authority": "BIISS", "type": "Indoor LED Display", "quantity": 1 },
+    {
+      "authority": "LGED (19 Districts)",
+      "type": "Indoor LED Display",
+      "quantity": 19
+    }
+  ],
+  "clients": [
+    {
+      "id": "client-industries",
+      "name": "Ministry of Industries",
+      "category": "Government Organizations",
+      "subItems": []
+    },
+    {
+      "id": "client-education",
+      "name": "Ministry of Education",
+      "category": "Government Organizations",
+      "subItems": []
+    },
+    {
+      "id": "client-lged",
+      "name": "Local Government Engineering Department (LGED)",
+      "category": "Government Organizations",
+      "subItems": []
+    },
+    {
+      "id": "client-bimrad",
+      "name": "Bangladesh Institute of Maritime Research and Development (BIMRAD)",
+      "category": "Research & Strategic Institutions",
+      "subItems": []
+    },
+    {
+      "id": "client-biiss",
+      "name": "Bangladesh Institute of International and Strategic Studies (BIISS)",
+      "category": "Research & Strategic Institutions",
+      "subItems": []
+    },
+    {
+      "id": "client-museum",
+      "name": "Military Museum",
+      "category": "Cultural & Public Institutions",
+      "subItems": []
+    }
+  ],
+  "partners": [
+    {
+      "id": "partner-lged",
+      "name": "LGED",
+      "logo": "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785750939/gbl-removebg-preview_klosg5.png"
+    },
+    {
+      "id": "partner-samsung",
+      "name": "Samsung (LED Partner)",
+      "logo": "https://res.cloudinary.com/dba0ebn3c/image/upload/v1786780963/image-removebg-preview_3_mfzedr.png"
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": "ceo-1",
+      "name": "MD Nahid Afser",
+      "role": "Chief Executive Officer & Founder",
+      "rank": "Executive Commander",
+      "experience": "12+ Years",
+      "workSince": "2014",
+      "department": "Executive Leadership & Global Trade",
+      "bio": "Spearheading global strategy, international export partnerships across Spain and Gulf territories, and institutional enterprise expansion.",
+      "opinion": "Building GBLent from the ground up has taught me that sovereign technological independence and rigorous international trade standards go hand in hand. Every milestone we achieve reinforces our commitment to excellence.",
+      "image": "https://res.cloudinary.com/dba0ebn3c/image/upload/v1785775645/avatar_mbzdwc.jpg",
+      "email": "nahid@gblent.com",
+      "isLeader": true,
+      "socials": {
+        "website": "https://gblent.com",
+        "profileUrl": "https://linkedin.com",
+        "email": "nahid@gblent.com"
+      }
+    }
+  ],
+  "professionalServices": [
+    "End-to-End Project Management",
+    "Installation, Testing & Commissioning",
+    "Technical Training",
+    "Preventive Maintenance Support",
+    "After-Sales Service"
+  ]
+}
